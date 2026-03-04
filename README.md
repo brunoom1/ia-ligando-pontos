@@ -37,3 +37,19 @@ Estou usando um tablet VAIO para desenvolver esse projeto, vou tentar usar somen
 Tenho um gemini pro que vou usar como co-piloto e pretendo usar o vscode web, já que náo encontrei nada muito bom para android, sistema do tablet.
 
 ## Vamos lá
+
+### Estrutura do projeto
+
+O projeto sera estruturado num monorepo. 
+
+root
+  - frontend
+    - src - javascript do jogo
+    - home - sobre o jogo, criar sala, ver salas
+    - salas - lista de salas abertas, entrar em sala
+    - sala - sala x, uma sala criada por um usuário
+    - game - jogo com pessoas de uma sala. 
+  - backend
+    - src - javascript do jogo
+
+O frontend deve ser capaz de acessar informações de modelos e lógica definida no backend no momento de desenvolvimento e buildagem afim de reutilizar cõdigo
